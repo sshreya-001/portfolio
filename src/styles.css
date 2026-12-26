@@ -1165,7 +1165,7 @@ ul {
 
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -1176,6 +1176,10 @@ ul {
   background: var(--bg-tertiary);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
+}
+
+.cert-badge-card-featured {
+  border-color: var(--accent-primary);
 }
 
 .cert-badge-icon {
@@ -1208,6 +1212,28 @@ ul {
   font-size: 13px;
   color: var(--text-secondary);
   line-height: 1.45;
+}
+
+.cert-verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.cert-verify-link:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+.cert-verify-link svg {
+  width: 13px;
+  height: 13px;
 }
 
 /* --------------------------------------------------------------------------
@@ -2230,6 +2256,10 @@ ul {
 
   .contact-channels-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
   }
 }
 
